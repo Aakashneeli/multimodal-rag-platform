@@ -1,0 +1,5 @@
+Phase 2 delivers the first grounded text and document chat slice for the library.
+
+The system copies imported documents into managed storage before retrieval.
+
+Every grounded answer must cite the exact source segment it relies on.
